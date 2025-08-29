@@ -1,0 +1,110 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f6fc;
+  color: #333;
+}
+
+header {
+  background: #a35dd7;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: url('images/hero.jpg') no-repeat center/cover;
+  color: white;
+}
+
+.btn {
+  background: #a35dd7;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.catalogo .productos {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.producto {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  width: 30%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+#carrito {
+  position: fixed;
+  top: 100px;
+  right: 20px;
+  background: white;
+  border: 2px solid #a35dd7;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+.popup-content {
+  background: white;
+  margin: 15% auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+}
+
+#map {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+footer {
+  background: #a35dd7;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}

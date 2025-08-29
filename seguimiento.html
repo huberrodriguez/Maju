@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguimiento de Pedido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="iniciarSeguimiento()">
+    <header>
+        <h1>📦 Seguimiento de tu Pedido</h1>
+        <a href="catalogo.html">⬅️ Volver a la tienda</a>
+    </header>
+
+    <main>
+        <section class="seguimiento">
+            <p><strong>Número de pedido:</strong> <span id="numero-pedido"></span></p>
+            <p><strong>Estado actual:</strong> <span id="estado-actual">Confirmado</span></p>
+
+            <div class="progreso">
+                <div id="barra-progreso"></div>
+            </div>
+
+            <button onclick="window.open('https://www.google.com/maps', '_blank')">
+                📍 Ver ubicación en tiempo real
+            </button>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

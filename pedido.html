@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<a href="catalogo.html">Catálogo</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container checkout">
+<section class="resumen">
+<h2>Resumen de compra</h2>
+<ul id="resumen-items"></ul>
+<div class="resumen-totales">
+<label for="cupon">Cupón:</label>
+<input id="cupon" type="text" placeholder="AMORYAMISTAD10"/>
+<button class="btn-outline" id="aplicar-cupon">Aplicar</button>
+<p>Subtotal: <span id="res-subtotal">$0</span></p>
+<p>Descuento: <span id="res-descuento">$0</span></p>
+<label for="ciudad">Ciudad</label>
+<select id="ciudad">
+<option value="Bogotá">Bogotá</option>
+<option value="Medellín">Medellín</option>
+<option value="Cali">Cali</option>
+<option value="Otra">Otra ciudad</option>
+</select>
+<p>Envío estimado: <span id="res-envio">$0</span></p>
+<p class="total-strong">Total a pagar: <span id="res-total">$0</span></p>
+</div>
+</section>
+
+
+<section class="formulario">
+<h2>Datos del pedido</h2>
+<form id="orderForm">
+<label>Nombre completo
+<input name="nombre" required />
+</label>
+<label>Teléfono
+<input name="telefono" required />
+</label>
+<label>Correo (opcional)
+<input type="email" name="email" />
+</label>
+<label>Dirección de entrega
+<input name="direccion" placeholder="Calle 123 #45-67" required />
+</label>
+<label>Barrio
+<input name="barrio" required />
+</label>
+<label>Indicaciones para el domiciliario (opcional)
+<textarea name="indicaciones" rows="3" placeholder="Portería, torre, piso, etc."></textarea>
+</label>
+<label>Método de pago
+<select name="pago" required>
+<option value="Contraentrega">Contraentrega</option>
